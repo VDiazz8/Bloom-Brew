@@ -1,0 +1,206 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    background-color:#f8f4ee;
+    color:#4a3b2c;
+}
+
+/* HEADER */
+
+header{
+    background:#faf7f1;
+    border-bottom:1px solid #ddd;
+    padding-top:30px;
+}
+
+.logo-container{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.logo-container h1{
+    font-size:4rem;
+    color:#5a4127;
+}
+
+.logo-container p{
+    font-size:1.1rem;
+    color:#777;
+    letter-spacing:2px;
+}
+
+.logo-container img{
+    width: 150px;
+    height: auto;
+    margin-top: -4vh;
+    margin-bottom: -2vh;
+}
+
+/* MENU */
+
+nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:20px;
+    border-top:1px solid #e0e0e0;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#4a3b2c;
+    font-size:1rem;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+nav a:hover,
+.active{
+    color:#607545;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+}
+
+.icons i{
+    font-size:1.2rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icons i:hover{
+    color:#7d9c62;
+    transform:scale(1.1);
+}
+
+/* CARDS */
+
+.cards{
+    max-width:1400px;
+    margin:50px auto;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:380px;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:30px;
+    text-align:center;
+}
+
+.card-content h4{
+    font-size:.85rem;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.card-content h2{
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+.card-content p{
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+/* CORES DOS CARDS */
+
+.flor{
+    background:#f4e6e1;
+}
+
+.cafe{
+    background:#eadbc7;
+}
+
+.livro{
+    background:#e6ebd8;
+}
+
+/* BOTÕES */
+
+button{
+    border:none;
+    background:none;
+    color:#5a4127;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    color:#7d9c62;
+    transform:translateX(5px);
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:50px;
+    text-align:center;
+    padding:30px;
+    background:#3f4f2b;
+    color:white;
+    font-size:1.1rem;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1200px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:768px){
+
+    .logo-container h1{
+        font-size:2.5rem;
+    }
+
+    .card{
+        width:90%;
+    }
+}

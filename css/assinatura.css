@@ -1,0 +1,244 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    background:#f8f4ee;
+    color:#4b3a2c;
+}
+
+/* HEADER */
+
+header{
+    background:#faf8f3;
+    border-bottom:1px solid #ddd;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    padding:20px 50px;
+    gap:15px;
+}
+
+.logo{
+    width:80px;
+}
+
+.brand h1{
+    font-size:3rem;
+    color:#4e3725;
+}
+
+.brand p{
+    color:#777;
+    letter-spacing:2px;
+}
+
+/* MENU */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    border-top:1px solid #e5e5e5;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#4b3a2c;
+    transition:.3s;
+    cursor:pointer;
+}
+
+nav a:hover,
+.active{
+    color:#607545;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+}
+
+.icons i{
+    font-size:1.2rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icons i:hover{
+    color:#607545;
+    transform:scale(1.1);
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+.hero h2{
+    font-size:4rem;
+    color:#3f4f2b;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+    font-size:1.2rem;
+}
+
+/* PLANOS */
+
+.plans{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.plan{
+    width:360px;
+    border-radius:30px;
+    padding:35px;
+    text-align:center;
+    position:relative;
+    transition:.3s;
+}
+
+.plan:hover{
+    transform:translateY(-10px);
+}
+
+.basic{
+    background:#f0dfd8;
+}
+
+.intermediate{
+    background:#efe2cb;
+}
+
+.premium{
+    background:#e2e8d5;
+}
+
+.plan-icon{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#b87d69;
+    color:white;
+    margin:-75px auto 20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:2rem;
+}
+
+.intermediate .plan-icon{
+    background:#c59c67;
+}
+
+.premium .plan-icon{
+    background:#6f8450;
+}
+
+.tag{
+    position:absolute;
+    top: 35px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#556b2f;
+    color:white;
+    padding:8px 18px;
+    border-radius:8px;
+    font-size:.9rem;
+}
+
+.plan h3{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    display:block;
+    margin-bottom:25px;
+}
+
+.price{
+    margin-bottom:25px;
+}
+
+.price strong{
+    font-size:4rem;
+    font-weight:normal;
+}
+
+.price span{
+    font-size:1.2rem;
+}
+
+/* BENEFÍCIOS */
+
+.benefits{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:left;
+    margin-bottom:25px;
+}
+
+.benefits p{
+    margin-bottom:18px;
+    line-height:1.5;
+}
+
+.benefits i{
+    width:25px;
+    color:#7a5a42;
+}
+
+/* BOTÃO */
+
+button{
+    width:100%;
+    border:none;
+    padding:16px;
+    border-radius:10px;
+    font-size:1.1rem;
+    color:white;
+    background:#556b2f;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    opacity:.9;
+}
+
+/* FOOTER */
+
+footer{
+    background:#3f4f2b;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+    font-size:1.1rem;
+}
