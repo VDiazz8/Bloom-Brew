@@ -242,3 +242,26 @@ footer{
     margin-top:40px;
     font-size:1.1rem;
 }
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h2{
+        font-size:2.5rem;
+    }
+
+    .brand h1{
+        font-size:2rem;
+    }
+}

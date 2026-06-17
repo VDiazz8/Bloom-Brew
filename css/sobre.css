@@ -204,3 +204,46 @@ footer{
     margin-top:50px;
     font-size:1.1rem;
 }
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+    .about-top{
+        flex-direction:column;
+    }
+
+    .info-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .diferenciais-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:700px){
+
+    .about-text h2{
+        font-size:3rem;
+    }
+
+    .info-cards,
+    .diferenciais-grid{
+        grid-template-columns:1fr;
+    }
+
+    .brand h1{
+        font-size:2rem;
+    }
+}
